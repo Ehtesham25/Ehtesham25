@@ -18,7 +18,7 @@
 </ul> 
 <h3 align="left">What I can do:</h3>
 <ul>
-<li align="left">🌱 I’m Full Time MERN Stack developer.</li>
+<li align="left">🌱 I’m Full time MERN Stack developer.</li>
 <li align="left">🌱 I have full grip in Next JS and Typescript.</li>
 <li align="left">💪 My strength in rapid responsive Designing in React JS and mobile applications using React native.</li>
 <li align="left">🎨 I can design amazing layouts using Bootstrap, MUI, and Ant design.</li>
