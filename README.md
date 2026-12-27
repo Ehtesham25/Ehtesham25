@@ -16,7 +16,7 @@
 <li>🚀 Developed Multiple Websites and mobile applications for several businesses.</li>
 <li>🚀 Developed several websites using Tailwind CSS.</li>
 </ul> 
-<h3 align="left">What I can do:</h3>
+<h3 align="left">What I can do:</h3> 
 <ul>
 <li align="left">🌱 I’m Full time MERN Stack developer.</li>
 <li align="left">🌱 I have full grip in Next JS and Typescript.</li>
