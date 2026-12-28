@@ -2,7 +2,7 @@
 <h3 align="left">A passionate MERN Stack developer.</h3> 
 
 <h3> My Working Experience:</h3>
-<ul>
+<ul> 
 <li>🙋Working as full-stack developer at <a href="https://12u12.com/">12u12 Technology.</a> </li>
 <li>🙋Working on  <a href="https://app-dev.12u12.com/symptom/">12u12</a> web application using React JS. </li>
 <li>🙋ex-employee of <a href="https://nesl-it.com/">Nesl-IT.</a> </li>
